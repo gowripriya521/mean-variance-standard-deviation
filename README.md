@@ -1,134 +1,141 @@
-# 📊 Mean, Variance and Standard Deviation Calculator
+# 📊 Python Data Analysis Projects
 
 \<p align="center">
-&#x20; \<b>Python • NumPy • Statistical Analysis • Data Analytics\</b>
+&#x20; \<b>Python • Data Analysis • NumPy • Statistics • Data Visualization\</b>
 \</p>
 
 \<p align="center">
-&#x20; A Python-based statistical calculator that uses NumPy to perform mathematical and statistical operations on a 3×3 matrix, including mean, variance, standard deviation, maximum, minimum, and sum.
+&#x20; A collection of hands-on Python Data Analysis projects focused on data manipulation, statistical calculations, data visualization, and real-world data exploration.
 \</p>
 
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Python-Programming-blue?logo=python](https://img.shields.io/badge/Python-Programming-blue?logo=python)" />
 &#x20; \<img src="[https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy)" />
-&#x20; \<img src="[https://img.shields.io/badge/Statistics-Data%20Analysis-orange](https://img.shields.io/badge/Statistics-Data%20Analysis-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-freeCodeCamp-green](https://img.shields.io/badge/Project-freeCodeCamp-green)" />
+&#x20; \<img src="[https://img.shields.io/badge/Data-Analysis-orange](https://img.shields.io/badge/Data-Analysis-orange)" />
+&#x20; \<img src="[https://img.shields.io/badge/Statistics-Learning-green](https://img.shields.io/badge/Statistics-Learning-green)" />
+&#x20; \<img src="[https://img.shields.io/badge/Platform-freeCodeCamp-success](https://img.shields.io/badge/Platform-freeCodeCamp-success)" />
 \</p>
 
 ---
 
-## 📌 About the Project
+## 📌 About This Repository
 
-The **Mean, Variance and Standard Deviation Calculator** is a Python project developed as part of the freeCodeCamp Data Analysis with Python curriculum.
+Welcome to my **Python Data Analysis Projects Repository!**
 
-This project uses the NumPy library to convert a list of nine numerical values into a 3×3 matrix and calculate important statistical measures.
+This repository contains practical projects developed as part of my learning journey in Python programming and Data Analysis.
 
-It performs calculations across rows, columns, and the entire matrix to understand data distribution and statistical properties.
+The projects focus on understanding numerical data, statistical calculations, data manipulation, and visualization using Python libraries.
 
-The project helps develop practical knowledge of Python programming, NumPy arrays, matrix operations, and fundamental statistical analysis.
+Through these hands-on implementations, I am developing my skills in Python, data analysis, problem-solving, and working with real-world datasets.
 
-## 🎯 Project Objectives
+## 🎯 Learning Objectives
 
-- Understand NumPy arrays and matrix operations.
-- Convert a list of numbers into a 3×3 matrix.
-- Calculate statistical measures using NumPy.
-- Perform row-wise and column-wise calculations.
-- Understand flattened matrix operations.
-- Implement input validation using Python.
-- Practice mathematical and statistical programming.
+- Understand Python programming for Data Analysis.
+- Learn numerical computing using NumPy.
+- Perform statistical calculations.
+- Understand data manipulation techniques.
+- Explore data visualization concepts.
+- Work with real-world datasets.
+- Improve analytical thinking and problem-solving skills.
+- Build practical Data Analysis projects.
 
-## ✨ Key Features
+## 📂 Projects Included
 
-The calculator performs six statistical operations:
+### 1. Mean, Variance and Standard Deviation Calculator
 
-| Statistical Measure | Description                          |
-| ------------------- | ------------------------------------ |
-| Mean                | Calculates the average value         |
-| Variance            | Measures data spread around the mean |
-| Standard Deviation  | Measures the dispersion of values    |
-| Maximum             | Finds the largest value              |
-| Minimum             | Finds the smallest value             |
-| Sum                 | Calculates the total of values       |
+\<badge color="success">Python + NumPy\</badge>
 
-Each operation is performed in three ways:
+A statistical calculator that converts nine numerical values into a 3×3 matrix and calculates statistical measures.
 
-1. Row-wise calculations.
-2. Column-wise calculations.
-3. Calculations across the flattened matrix.
+**Key features:**
 
-## 🏗️ Project Architecture
+- Mean calculation.
+- Variance calculation.
+- Standard deviation.
+- Maximum and minimum values.
+- Sum of elements.
+- Row-wise calculations.
+- Column-wise calculations.
+- Flattened matrix calculations.
+
+**Technologies:** Python, NumPy.
+
+### 2. Medical Data Visualizer
+
+A Python Data Analysis project focused on medical data visualization.
+
+### 3. Demographic Data Analyzer
+
+A Python project focused on demographic data analysis.
+
+### 4. Page View Time Series Visualizer
+
+A project focused on time-series data visualization.
+
+### 5. Sea Level Predictor
+
+A project focused on sea-level data and prediction.
+
+*Individual project implementations and requirements are available inside their respective folders.*
+
+## 🏗️ Repository Architecture
+
+The following diagram illustrates the organization of this repository and its learning modules.
 
 ```mermaid
 flowchart TD
-    A["User Input: List of 9 Numbers"]
-    --> B["Input Validation"]
+    A["📊 Python Data Analysis Projects"]
 
-    B --> C["Convert List into NumPy Array"]
+    A --> B["Statistical Analysis"]
+    A --> C["Medical Data Analysis"]
+    A --> D["Demographic Analysis"]
+    A --> E["Time Series Analysis"]
+    A --> F["Environmental Data Analysis"]
 
-    C --> D["Reshape into 3×3 Matrix"]
+    B --> G["Mean, Variance & Standard Deviation"]
+    C --> H["Medical Data Visualizer"]
+    D --> I["Demographic Data Analyzer"]
+    E --> J["Page View Time Series Visualizer"]
+    F --> K["Sea Level Predictor"]
 
-    D --> E["Statistical Calculations"]
-
-    E --> F["Row-wise Operations"]
-
-    E --> G["Column-wise Operations"]
-
-    E --> H["Flattened Matrix Operations"]
-
-    F --> I["Mean, Variance, Standard Deviation"]
-    G --> I
-    H --> I
-
-    I --> J["Maximum, Minimum and Sum"]
-
-    J --> K["Return Results as Dictionary"]
+    G --> L["Python Data Analysis Skills"]
+    H --> L
+    I --> L
+    J --> L
+    K --> L
 ```
 
-## 🧮 Statistical Operations
-
-The project calculates the following measures:
-
-- **Mean:** Average of numerical values.
-- **Variance:** Measures how far values spread from the mean.
-- **Standard Deviation:** Square root of variance.
-- **Maximum:** Highest numerical value.
-- **Minimum:** Lowest numerical value.
-- **Sum:** Total of all numerical values.
-
-## 🛠️ Technologies Used
-
-| Technology | Purpose                                      |
-| ---------- | -------------------------------------------- |
-| Python     | Programming language                         |
-| NumPy      | Numerical calculations and matrix operations |
-| Unittest   | Testing and validation                       |
-| Git        | Version control                              |
-| GitHub     | Code hosting                                 |
-
-## 📂 Project Structure
+## 📁 Repository Structure
 
 ```text
 mean-variance-standard-deviation/
 │
-├── main.py
-│   └── Main program for testing
+├── Page View Time Series Visualizer/
 │
-├── mean_var_std.py
-│   └── Statistical calculation function
+├── Sea Level Predictor/
 │
-├── test_module.py
-│   └── Unit testing
+├── Medical Data Visualizer/
 │
-├── requirements.txt
-│   └── Project dependencies
+├── demographic data analyzer/
+│
+├── mean variance/
 │
 └── README.md
-    └── Project documentation
 ```
 
-*Note: This is the standard freeCodeCamp project structure. Verify the actual filenames in your repository before publishing.*
+## 🛠️ Technologies and Tools
 
-## ⚙️ Installation and Setup
+| Technology         | Purpose                       |
+| ------------------ | ----------------------------- |
+| Python             | Programming language          |
+| NumPy              | Numerical computing           |
+| Statistics         | Statistical analysis          |
+| Data Analysis      | Data exploration              |
+| Data Visualization | Visual representation of data |
+| Git                | Version control               |
+| GitHub             | Project hosting               |
+
+## ⚙️ Getting Started
 
 ### Step 1: Clone the Repository
 
@@ -136,83 +143,69 @@ mean-variance-standard-deviation/
 git clone https://github.com/gowripriya521/mean-variance-standard-deviation.git
 ```
 
-### Step 2: Navigate to the Project
+### Step 2: Navigate to the Repository
 
 ```bash
 cd mean-variance-standard-deviation
 ```
 
-### Step 3: Create a Virtual Environment
+### Step 3: Choose a Project
+
+Open the project folder you want to explore.
+
+For example:
 
 ```bash
-python -m venv venv
+cd "mean variance"
 ```
 
-### Step 4: Activate the Virtual Environment
+### Step 4: Install Dependencies
 
-**Windows:**
+Install the dependencies specified in the selected project's `requirements.txt`.
 
-```bash
-venv\Scripts\activate
-```
-
-### Step 5: Install NumPy
+For the Mean, Variance and Standard Deviation Calculator:
 
 ```bash
 pip install numpy
 ```
 
-Or install the project dependencies:
+### Step 5: Run the Project
 
-```bash
-pip install -r requirements.txt
-```
+Follow the execution instructions provided in the individual project files.
 
-### Step 6: Run the Program
-
-```bash
-python main.py
-```
-
-## 🧪 Testing
-
-Run the unit tests using:
-
-```bash
-python -m unittest test_module.py
-```
-
-Testing helps verify the statistical calculations and input validation.
-
-## 📚 Concepts Learned
+## 📚 Concepts Practiced
 
 - Python Programming
 - NumPy Arrays
-- Matrix Reshaping
-- Statistical Calculations
+- Matrix Operations
+- Statistical Analysis
 - Mean and Variance
 - Standard Deviation
-- Row and Column Operations
-- Array Flattening
-- Input Validation
-- Unit Testing
+- Data Manipulation
+- Data Visualization
+- Time Series Analysis
+- Data Exploration
+- Problem Solving
 
 ## 🚀 Future Learning Goals
 
-- Explore advanced NumPy operations.
-- Practice Pandas data manipulation.
-- Perform Exploratory Data Analysis (EDA).
-- Create statistical data visualizations.
-- Work with real-world datasets.
-- Build more Python-based data analytics projects.
+- Advanced Python Programming
+- Pandas for Data Analysis
+- Advanced NumPy Operations
+- Exploratory Data Analysis (EDA)
+- Matplotlib and Seaborn
+- Data Cleaning and Preprocessing
+- Statistical Data Analysis
+- Machine Learning Fundamentals
+- Real-World Data Analytics Projects
 
 ## 👩‍💻 About the Developer
 
 **Gowri Priya**
 
-Aspiring Python Developer and Data Analytics enthusiast interested in Python programming, SQL, NumPy, statistical analysis, and data visualization.
+Aspiring Python Developer interested in Data Analysis, Python Programming, SQL, Backend Development, and AI technologies.
 
-This project is part of my continuous learning journey in Python programming and Data Analytics.
+I use this repository to document my learning journey, practice analytical concepts, and build practical Python projects.
 
 ## 🤝 Connect With Me
 
@@ -221,6 +214,6 @@ This project is part of my continuous learning journey in Python programming and
 
 ---
 
-\<p align="center">   \<b>Learn Statistics • Practice Python • Understand Data 📊\</b> \</p>
+\<p align="center">   \<b>Learn • Analyze • Visualize • Grow 🚀\</b> \</p>
 
-\<p align="center">   ⭐ If you find this project useful, consider giving it a star! \</p>
+\<p align="center">   ⭐ If you find this repository useful, consider giving it a star! \</p>
