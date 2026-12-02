@@ -1,5 +1,5 @@
 # 📊 Python Data Analysis Projects
-
+                 
 <p align="center">
   <b>Python • Data Analysis • NumPy • Statistics • Data Visualization</b>
 </p>
