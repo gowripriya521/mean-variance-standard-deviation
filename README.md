@@ -1,20 +1,20 @@
 # 📊 Python Data Analysis Projects
 
-\<p align="center">
-&#x20; \<b>Python • Data Analysis • NumPy • Statistics • Data Visualization\</b>
-\</p>
+<p align="center">
+  <b>Python • Data Analysis • NumPy • Statistics • Data Visualization</b>
+</p>
 
-\<p align="center">
-&#x20; A collection of hands-on Python Data Analysis projects focused on data manipulation, statistical calculations, data visualization, and real-world data exploration.
-\</p>
+<p align="center">
+  A collection of hands-on Python Data Analysis projects focused on data manipulation, statistical calculations, data visualization, and real-world data exploration.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Programming-blue?logo=python](https://img.shields.io/badge/Python-Programming-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data-Analysis-orange](https://img.shields.io/badge/Data-Analysis-orange)" />
-&#x20; \<img src="[https://img.shields.io/badge/Statistics-Learning-green](https://img.shields.io/badge/Statistics-Learning-green)" />
-&#x20; \<img src="[https://img.shields.io/badge/Platform-freeCodeCamp-success](https://img.shields.io/badge/Platform-freeCodeCamp-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Programming-blue?logo=python" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy" />
+  <img src="https://img.shields.io/badge/Data-Analysis-orange" />
+  <img src="https://img.shields.io/badge/Statistics-Learning-green" />
+  <img src="https://img.shields.io/badge/Platform-freeCodeCamp-success" />
+</p>
 
 ---
 
@@ -43,11 +43,11 @@ Through these hands-on implementations, I am developing my skills in Python, dat
 
 ### 1. Mean, Variance and Standard Deviation Calculator
 
-\<badge color="success">Python + NumPy\</badge>
+**Technologies:** Python, NumPy
 
 A statistical calculator that converts nine numerical values into a 3×3 matrix and calculates statistical measures.
 
-**Key features:**
+**Key Features:**
 
 - Mean calculation.
 - Variance calculation.
@@ -58,23 +58,21 @@ A statistical calculator that converts nine numerical values into a 3×3 matrix 
 - Column-wise calculations.
 - Flattened matrix calculations.
 
-**Technologies:** Python, NumPy.
-
 ### 2. Medical Data Visualizer
 
-A Python Data Analysis project focused on medical data visualization.
+A Python Data Analysis project focused on medical data exploration and visualization.
 
 ### 3. Demographic Data Analyzer
 
-A Python project focused on demographic data analysis.
+A Python project focused on analyzing demographic information and extracting meaningful insights.
 
 ### 4. Page View Time Series Visualizer
 
-A project focused on time-series data visualization.
+A project focused on analyzing and visualizing time-series data using Python.
 
 ### 5. Sea Level Predictor
 
-A project focused on sea-level data and prediction.
+A project focused on historical sea-level data analysis, visualization, and prediction.
 
 *Individual project implementations and requirements are available inside their respective folders.*
 
@@ -125,15 +123,15 @@ mean-variance-standard-deviation/
 
 ## 🛠️ Technologies and Tools
 
-| Technology         | Purpose                       |
-| ------------------ | ----------------------------- |
-| Python             | Programming language          |
-| NumPy              | Numerical computing           |
-| Statistics         | Statistical analysis          |
-| Data Analysis      | Data exploration              |
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| NumPy | Numerical computing |
+| Statistics | Statistical analysis |
+| Data Analysis | Data exploration |
 | Data Visualization | Visual representation of data |
-| Git                | Version control               |
-| GitHub             | Project hosting               |
+| Git | Version control |
+| GitHub | Project hosting |
 
 ## ⚙️ Getting Started
 
@@ -214,6 +212,10 @@ I use this repository to document my learning journey, practice analytical conce
 
 ---
 
-\<p align="center">   \<b>Learn • Analyze • Visualize • Grow 🚀\</b> \</p>
+<p align="center">
+  <b>Learn • Analyze • Visualize • Grow 🚀</b>
+</p>
 
-\<p align="center">   ⭐ If you find this repository useful, consider giving it a star! \</p>
+<p align="center">
+  ⭐ If you find this repository useful, consider giving it a star!
+</p>
