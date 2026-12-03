@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy" />
   <img src="https://img.shields.io/badge/Data-Analysis-orange" />
   <img src="https://img.shields.io/badge/Statistics-Learning-green" />
-  <img src="https://img.shields.io/badge/Platform-freeCodeCamp-success" />
+  <img src="https://img.shields.io/badge/Platform-freeCodeCamp-success" />        
 </p>
 
 ---
